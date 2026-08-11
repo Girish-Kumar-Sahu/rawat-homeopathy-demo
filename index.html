@@ -396,7 +396,47 @@
       gap: 2rem;
       margin-bottom: 2rem;
     }
+/* Gallery Container */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 5%;
+}
 
+/* Individual Photo Card */
+.photo-card {
+  background: var(--bg-surface, #ffffff);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border, #e0e0e0);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Fit & Crop */
+.photo-card img {
+  width: 100%;
+  height: 220px;            /* Fixed height for uniform cards */
+  object-fit: cover;        /* Keeps photos proportional without stretching */
+  display: block;
+}
+
+/* Optional Captions */
+.photo-caption {
+  padding: 0.8rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark, #333333);
+  text-align: center;
+}
     .footer-bottom {
       border-top: 1px solid rgba(255,255,255,0.1);
       padding-top: 1.5rem;
@@ -539,7 +579,22 @@
       </div>
     </div>
   </section>
+<div class="photo-gallery">
+  <div class="photo-card">
+    <img src="1.png" alt="Serenity Spa Front Signboard">
+   
+  </div>
+  
+  <div class="photo-card">
+    <img src="2.png" alt="Serenity Spa Interior">
+  
+  </div>
 
+  <div class="photo-card">
+    <img src="3.png" alt="Clinic Reception Desk">
+
+  </div>
+</div>
   <!-- Conditions Treated Tag Cloud -->
   <section class="conditions-section" id="conditions">
     <div class="section-header">
